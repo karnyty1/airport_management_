@@ -1,0 +1,17 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  aircraft: one
+  flight: one
+  scheduled_departure_at: 2026-05-23 17:07:41
+  scheduled_arrival_at: 2026-05-23 17:07:41
+  actual_departure_at: 2026-05-23 17:07:41
+  actual_arrival_at: 2026-05-23 17:07:41
+
+two:
+  aircraft: two
+  flight: two
+  scheduled_departure_at: 2026-05-23 17:07:41
+  scheduled_arrival_at: 2026-05-23 17:07:41
+  actual_departure_at: 2026-05-23 17:07:41
+  actual_arrival_at: 2026-05-23 17:07:41

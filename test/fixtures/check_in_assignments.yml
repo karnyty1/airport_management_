@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  check_in_counter: one
+  flight_instance: one
+  active_from: 2026-05-24 15:54:04
+  active_to: 2026-05-24 15:54:04
+
+two:
+  check_in_counter: two
+  flight_instance: two
+  active_from: 2026-05-24 15:54:04
+  active_to: 2026-05-24 15:54:04

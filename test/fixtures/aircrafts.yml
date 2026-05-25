@@ -1,0 +1,13 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  model: MyString
+  tail_number: MyString
+  total_seats: 1
+  airline: one
+
+two:
+  model: MyString
+  tail_number: MyString
+  total_seats: 1
+  airline: two
